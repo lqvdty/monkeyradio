@@ -6,7 +6,7 @@
     <atom:link href="https://www.monkeyradio.in/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Independent and colourful radio out of Hyderabad. New shows from the Monkey Radio India Mixcloud archive.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:58:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:44:09 GMT</lastBuildDate>
     <generator>scripts/build-feed.mjs</generator>
     <image>
       <url>https://www.monkeyradio.in/assets/icon-512.png</url>
@@ -23,7 +23,7 @@
       <itunes:email>monkeyradio.in@gmail.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>Mam Dem Up Pres. Music &amp; Meditation</title>
+      <title>Mam Dem Up Pres. Music &amp; Meditation 05.12.2026</title>
       <link>https://www.mixcloud.com/monkeyradioindia/mam-dem-up-pres-music-meditation/</link>
       <guid isPermaLink="true">https://www.mixcloud.com/monkeyradioindia/mam-dem-up-pres-music-meditation/</guid>
       <pubDate>Fri, 04 Dec 2026 07:35:27 GMT</pubDate>

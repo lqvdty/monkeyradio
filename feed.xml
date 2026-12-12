@@ -6,7 +6,7 @@
     <atom:link href="https://www.monkeyradio.in/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Independent and colourful radio out of Hyderabad. New shows from the Monkey Radio India Mixcloud archive.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:41:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:23:21 GMT</lastBuildDate>
     <generator>scripts/build-feed.mjs</generator>
     <image>
       <url>https://www.monkeyradio.in/assets/icon-512.png</url>
@@ -22,6 +22,24 @@
       <itunes:name>Monkey Radio India</itunes:name>
       <itunes:email>monkeyradio.in@gmail.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Spellbound pres.  Morph3us 12.12.2026</title>
+      <link>https://www.mixcloud.com/monkeyradioindia/spellbound-pres-morph3us-12122026/</link>
+      <guid isPermaLink="true">https://www.mixcloud.com/monkeyradioindia/spellbound-pres-morph3us-12122026/</guid>
+      <pubDate>Sat, 12 Dec 2026 11:36:02 GMT</pubDate>
+      <description>Selector: Spellbound - 59 min - House, Minimal house, Electro, Electro house, Electronic - Listen on Mixcloud.</description>
+      <category>House</category>
+      <category>Minimal house</category>
+      <category>Electro</category>
+      <category>Electro house</category>
+      <category>Electronic</category>
+      <media:thumbnail url="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/7/c/3/2/9626-faf8-4bc8-a8b9-0ab03a4b99e3"/>
+      <itunes:author>Spellbound</itunes:author>
+      <itunes:summary>Selector: Spellbound - 59 min - House, Minimal house, Electro, Electro house, Electronic - Listen on Mixcloud.</itunes:summary>
+      <itunes:duration>59:10</itunes:duration>
+      <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/7/c/3/2/9626-faf8-4bc8-a8b9-0ab03a4b99e3"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dj Def Hawk pres. True Cuts Hip Hop Funk Mix 07.12.2026.</title>
       <link>https://www.mixcloud.com/monkeyradioindia/dj-def-hawk-pres-true-cuts-hip-hop-funk-mix-07122026/</link>
@@ -1020,23 +1038,6 @@
       <itunes:summary>Selector: Malz - 1 hr 0 min - Dubstep, Drum and bass, Soundsystem, Dub - Listen on Mixcloud.</itunes:summary>
       <itunes:duration>1:00:59</itunes:duration>
       <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/b/4/7/1/3def-61b0-407c-9c8f-1828d0aeaca0"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Roots Unwired 12.10.2019</title>
-      <link>https://www.mixcloud.com/monkeyradioindia/roots-unwired-12102019/</link>
-      <guid isPermaLink="true">https://www.mixcloud.com/monkeyradioindia/roots-unwired-12102019/</guid>
-      <pubDate>Sat, 12 Oct 2019 13:19:26 GMT</pubDate>
-      <description>Selector: Mr Nobody - 58 min - Reggae, Dub, Roots reggae, Mrnobody - Listen on Mixcloud.</description>
-      <category>Reggae</category>
-      <category>Dub</category>
-      <category>Roots reggae</category>
-      <category>Mrnobody</category>
-      <media:thumbnail url="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/4/1/2/7/2dff-c703-488a-bf95-89dd49d790df"/>
-      <itunes:author>Mr Nobody</itunes:author>
-      <itunes:summary>Selector: Mr Nobody - 58 min - Reggae, Dub, Roots reggae, Mrnobody - Listen on Mixcloud.</itunes:summary>
-      <itunes:duration>58:18</itunes:duration>
-      <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/4/1/2/7/2dff-c703-488a-bf95-89dd49d790df"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

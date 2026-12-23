@@ -6,7 +6,7 @@
     <atom:link href="https://www.monkeyradio.in/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Independent and colourful radio out of Hyderabad. New shows from the Monkey Radio India Mixcloud archive.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:15:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:58:10 GMT</lastBuildDate>
     <generator>scripts/build-feed.mjs</generator>
     <image>
       <url>https://www.monkeyradio.in/assets/icon-512.png</url>
@@ -23,19 +23,20 @@
       <itunes:email>monkeyradio.in@gmail.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>Gayatri Pres. Dubalicious 22.12.2026</title>
-      <link>https://www.mixcloud.com/monkeyradioindia/gayatri-pres-dubalicious-22122026/</link>
-      <guid isPermaLink="true">https://www.mixcloud.com/monkeyradioindia/gayatri-pres-dubalicious-22122026/</guid>
-      <pubDate>Tue, 22 Dec 2026 03:13:58 GMT</pubDate>
-      <description>Selector: Gayatri - 53 min - Dub, Dubstep, Dubtronica - Listen on Mixcloud.</description>
+      <title>Gayatri Pres Dubalicious 23.12.2026</title>
+      <link>https://www.mixcloud.com/monkeyradioindia/gayatri-pres-dubalicious-23122026/</link>
+      <guid isPermaLink="true">https://www.mixcloud.com/monkeyradioindia/gayatri-pres-dubalicious-23122026/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:55:47 GMT</pubDate>
+      <description>Selector: Gayatri - 50 min - Dub, Afrobeat, Bass, Dubstep - Listen on Mixcloud.</description>
       <category>Dub</category>
+      <category>Afrobeat</category>
+      <category>Bass</category>
       <category>Dubstep</category>
-      <category>Dubtronica</category>
-      <media:thumbnail url="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/9/c/8/8/1b25-bb3e-4d4c-9ac4-f7be40692f2d"/>
+      <media:thumbnail url="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/f/1/1/d/b8ba-95c3-40b4-8ed7-8db3d3feb6c7"/>
       <itunes:author>Gayatri</itunes:author>
-      <itunes:summary>Selector: Gayatri - 53 min - Dub, Dubstep, Dubtronica - Listen on Mixcloud.</itunes:summary>
-      <itunes:duration>53:01</itunes:duration>
-      <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/9/c/8/8/1b25-bb3e-4d4c-9ac4-f7be40692f2d"/>
+      <itunes:summary>Selector: Gayatri - 50 min - Dub, Afrobeat, Bass, Dubstep - Listen on Mixcloud.</itunes:summary>
+      <itunes:duration>50:42</itunes:duration>
+      <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/f/1/1/d/b8ba-95c3-40b4-8ed7-8db3d3feb6c7"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>

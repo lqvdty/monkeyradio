@@ -6,7 +6,7 @@
     <atom:link href="https://www.monkeyradio.in/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Independent and colourful radio out of Hyderabad. New shows from the Monkey Radio India Mixcloud archive.</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:21:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:31:21 GMT</lastBuildDate>
     <generator>scripts/build-feed.mjs</generator>
     <image>
       <url>https://www.monkeyradio.in/assets/icon-512.png</url>
@@ -22,6 +22,24 @@
       <itunes:name>Monkey Radio India</itunes:name>
       <itunes:email>monkeyradio.in@gmail.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Dj Def Hawk pres. Heart Beats Hip Hop Mix 27.12.2026.</title>
+      <link>https://www.mixcloud.com/monkeyradioindia/dj-def-hawk-pres-heart-beats-hip-hop-mix-27122026/</link>
+      <guid isPermaLink="true">https://www.mixcloud.com/monkeyradioindia/dj-def-hawk-pres-heart-beats-hip-hop-mix-27122026/</guid>
+      <pubDate>Sat, 26 Dec 2026 22:06:46 GMT</pubDate>
+      <description>Selector: DJ Def Hawk - 44 min - Hip Hop, Underground hip hop, Rap, Old school hip hop, Vinyl Only - Listen on Mixcloud.</description>
+      <category>Hip Hop</category>
+      <category>Underground hip hop</category>
+      <category>Rap</category>
+      <category>Old school hip hop</category>
+      <category>Vinyl Only</category>
+      <media:thumbnail url="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/5/6/b/5/08e4-1c32-4f99-aa1e-daced202164f"/>
+      <itunes:author>DJ Def Hawk</itunes:author>
+      <itunes:summary>Selector: DJ Def Hawk - 44 min - Hip Hop, Underground hip hop, Rap, Old school hip hop, Vinyl Only - Listen on Mixcloud.</itunes:summary>
+      <itunes:duration>44:14</itunes:duration>
+      <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/5/6/b/5/08e4-1c32-4f99-aa1e-daced202164f"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Gayatri Pres Dubalicious 23.12.2026</title>
       <link>https://www.mixcloud.com/monkeyradioindia/gayatri-pres-dubalicious-23122026/</link>
@@ -1019,24 +1037,6 @@
       <itunes:summary>Selector: Mr Nobody - 49 min - Reggae, Dub, Mrnobody, Soundsystem - Listen on Mixcloud.</itunes:summary>
       <itunes:duration>49:19</itunes:duration>
       <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/0/3/6/e/b172-1530-45c4-8b4b-03eb3d83271d"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Souls Of Sound - Kartik Purnima Mix</title>
-      <link>https://www.mixcloud.com/monkeyradioindia/souls-of-sound-kartik-purnima-mix/</link>
-      <guid isPermaLink="true">https://www.mixcloud.com/monkeyradioindia/souls-of-sound-kartik-purnima-mix/</guid>
-      <pubDate>Tue, 12 Nov 2019 17:37:57 GMT</pubDate>
-      <description>Selector: Selecta Psylenz - 56 min - World, Psychill, Selectapsylenz, Soulsofsound, Monkeyradioindia - Listen on Mixcloud.</description>
-      <category>World</category>
-      <category>Psychill</category>
-      <category>Selectapsylenz</category>
-      <category>Soulsofsound</category>
-      <category>Monkeyradioindia</category>
-      <media:thumbnail url="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/5/a/8/c/9287-c577-4957-a60b-cd3135af5ba7"/>
-      <itunes:author>Selecta Psylenz</itunes:author>
-      <itunes:summary>Selector: Selecta Psylenz - 56 min - World, Psychill, Selectapsylenz, Soulsofsound, Monkeyradioindia - Listen on Mixcloud.</itunes:summary>
-      <itunes:duration>56:01</itunes:duration>
-      <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/5/a/8/c/9287-c577-4957-a60b-cd3135af5ba7"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

@@ -6,7 +6,7 @@
     <atom:link href="https://www.monkeyradio.in/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Independent and colourful radio out of Hyderabad. New shows from the Monkey Radio India Mixcloud archive.</description>
     <language>en-in</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:31:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:53:13 GMT</lastBuildDate>
     <generator>scripts/build-feed.mjs</generator>
     <image>
       <url>https://www.monkeyradio.in/assets/icon-512.png</url>
@@ -22,6 +22,22 @@
       <itunes:name>Monkey Radio India</itunes:name>
       <itunes:email>monkeyradio.in@gmail.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Malz pres. The Adam Show 28.12.26</title>
+      <link>https://www.mixcloud.com/monkeyradioindia/malz-pres-the-adam-show-122626/</link>
+      <guid isPermaLink="true">https://www.mixcloud.com/monkeyradioindia/malz-pres-the-adam-show-122626/</guid>
+      <pubDate>Mon, 28 Dec 2026 06:46:22 GMT</pubDate>
+      <description>Selector: Malz - 1 hr 1 min - Dubstep, Deep Dubstep, Bass - Listen on Mixcloud.</description>
+      <category>Dubstep</category>
+      <category>Deep Dubstep</category>
+      <category>Bass</category>
+      <media:thumbnail url="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/a/2/3/6/915c-9cfe-4da2-a0c1-2fc452325651"/>
+      <itunes:author>Malz</itunes:author>
+      <itunes:summary>Selector: Malz - 1 hr 1 min - Dubstep, Deep Dubstep, Bass - Listen on Mixcloud.</itunes:summary>
+      <itunes:duration>1:01:00</itunes:duration>
+      <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/a/2/3/6/915c-9cfe-4da2-a0c1-2fc452325651"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dj Def Hawk pres. Heart Beats Hip Hop Mix 27.12.2026.</title>
       <link>https://www.mixcloud.com/monkeyradioindia/dj-def-hawk-pres-heart-beats-hip-hop-mix-27122026/</link>
@@ -161,7 +177,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Malz pres. The Adam show</title>
+      <title>Malz pres. The Adam show 14.11.26</title>
       <link>https://www.mixcloud.com/monkeyradioindia/malz-pres-the-adam-show/</link>
       <guid isPermaLink="true">https://www.mixcloud.com/monkeyradioindia/malz-pres-the-adam-show/</guid>
       <pubDate>Sun, 15 Nov 2026 20:25:30 GMT</pubDate>
@@ -1020,23 +1036,6 @@
       <itunes:summary>Selector: Malz - 59 min - Dubstep, Drum &amp; Bass, Jungle/D&apos;n&apos;B - Listen on Mixcloud.</itunes:summary>
       <itunes:duration>59:52</itunes:duration>
       <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/7/f/9/b/58d9-8ebb-4c8b-bb84-fb067b83000f"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Roots Unwired 16.11.2019</title>
-      <link>https://www.mixcloud.com/monkeyradioindia/roots-unwired-16112019/</link>
-      <guid isPermaLink="true">https://www.mixcloud.com/monkeyradioindia/roots-unwired-16112019/</guid>
-      <pubDate>Sun, 17 Nov 2019 07:14:34 GMT</pubDate>
-      <description>Selector: Mr Nobody - 49 min - Reggae, Dub, Mrnobody, Soundsystem - Listen on Mixcloud.</description>
-      <category>Reggae</category>
-      <category>Dub</category>
-      <category>Mrnobody</category>
-      <category>Soundsystem</category>
-      <media:thumbnail url="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/0/3/6/e/b172-1530-45c4-8b4b-03eb3d83271d"/>
-      <itunes:author>Mr Nobody</itunes:author>
-      <itunes:summary>Selector: Mr Nobody - 49 min - Reggae, Dub, Mrnobody, Soundsystem - Listen on Mixcloud.</itunes:summary>
-      <itunes:duration>49:19</itunes:duration>
-      <itunes:image href="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/0/3/6/e/b172-1530-45c4-8b4b-03eb3d83271d"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
